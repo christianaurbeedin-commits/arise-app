@@ -1,17 +1,25 @@
 {
-  "version": "1.4.0",
-  "versionCode": 153,
-  "date": "2026-11-28",
+  "version": "1.7.0",
+  "versionCode": 157,
+  "date": "2026-12-20",
   "notes": [
-    "A phone that has the app installed again now rejoins the school by itself. Before, it could say it was not connected to the school even when the school was working perfectly, and then refuse the password.",
-    "The app keeps asking the school cloud until it gets an answer, and asks again whenever the signal comes back or the app is reopened. One missed check as the app opened used to leave it on its own for the rest of the session.",
-    "While it is still asking, the app says so, instead of saying the school is not connected.",
-    "Coordinator's Home: CONNECT THE SCHOOL appears only once the cloud has confirmed that the school is not yet connected. It is no longer offered while the answer is still unknown."
+    "Learner Home: your profile card is always first. Try this next is now a short summary there, with a count for each class; tap a class to see its suggestions, which are now on each class's own page.",
+    "Class leaderboard: the podium rises in 3D, the champion gets a crown and confetti. Tap the podium to play it again.",
+    "E-portfolio: your outputs are shown by subject as cards on a turning 3D ring, each with how much work is handed in and your average. Swipe through them, press Play to show them one by one, and tap a card to open that subject's outputs.",
+    "A phone that cannot draw 3D keeps the flat podium and cards, and a phone set to reduce motion shows them without movement.",
+    "Removed the page title that repeated the tab's own heading, and the “AI on this phone” label.",
+    "A new look. The bar at the bottom floats, the tab you are on shows its name on a gold pill, its icon bounces when tapped, and the bar gets smaller while you read and comes back when you scroll up. Each page starts with its name, which moves into the header as you scroll.",
+    "Handing in: the button says what is missing (“Add your work first”), turns while it works, and the message then says honestly whether the work has reached the school or is saved on this phone until it is back online.",
+    "Examinations: Submit is now held down until the bar fills, so an exam cannot be sent by an accidental tap."
   ],
   "notes_fil": [
-    "Ang teleponong muling na-install ang app ay kusa nang bumabalik sa paaralan. Dati, maaari nitong sabihing hindi ito konektado sa paaralan kahit maayos naman ang lahat, at pagkatapos ay tatanggihan ang password.",
-    "Patuloy na nagtatanong ang app sa school cloud hanggang may makuhang sagot, at nagtatanong muli tuwing babalik ang signal o bubuksang muli ang app. Dati, ang isang palyang pagtingin habang bumubukas ang app ay nag-iiwan dito nang nag-iisa sa buong session.",
-    "Habang nagtatanong pa, sinasabi ito ng app sa halip na sabihing hindi konektado ang paaralan.",
-    "Home ng coordinator: lumalabas lamang ang CONNECT THE SCHOOL kapag kinumpirma na ng cloud na hindi pa konektado ang paaralan. Hindi na ito inaalok habang hindi pa alam ang sagot."
+    "Home ng mag-aaral: laging nauuna ang iyong profile card. Maikling buod na lang doon ang Subukan ito, may bilang para sa bawat klase; pindutin ang klase para makita ang mga mungkahi, na nasa sariling pahina na ng bawat klase.",
+    "Leaderboard ng klase: umaangat sa 3D ang podium, may korona at confetti ang kampeon. Pindutin ang podium para i-play muli.",
+    "E-portfolio: ipinapakita ang iyong mga output ayon sa asignatura bilang mga card sa umiikot na 3D na bilog, bawat isa may bilang ng naipasang gawain at karaniwang marka. I-swipe ang mga ito, pindutin ang I-play para ipakita isa-isa, at pindutin ang card para buksan ang mga output ng asignaturang iyon.",
+    "Ang teleponong hindi kayang gumuhit ng 3D ay may patag na podium at mga card pa rin, at ang teleponong naka-set na bawasan ang galaw ay nagpapakita nang walang galaw.",
+    "Inalis ang pamagat ng pahina na umuulit sa sariling heading ng tab, at ang label na “AI sa teleponong ito”.",
+    "Bagong anyo. Lumulutang ang bar sa ibaba, nasa gintong pill ang pangalan ng tab na bukas, tumatalbog ang icon kapag pinindot, at lumiliit ang bar habang nagbabasa ka at bumabalik kapag nag-scroll pataas. Nagsisimula ang bawat pahina sa pangalan nito, na lumilipat sa header habang nag-scroll.",
+    "Pagpasa ng gawa: sinasabi ng button kung ano ang kulang (“Idagdag muna ang iyong gawa”), umiikot habang gumagana, at sinasabi ng mensahe nang tapat kung nakarating na sa paaralan ang gawa o naka-save sa teleponong ito hanggang may signal ulit.",
+    "Pagsusulit: pinipindot na nang matagal ang Ipasa hanggang mapuno ang bar, kaya hindi maipapasa ang pagsusulit sa aksidenteng pagpindot."
   ]
 }
