@@ -1,8 +1,16 @@
 {
-  "version": "1.7.0",
-  "versionCode": 157,
+  "version": "1.9.0",
+  "versionCode": 159,
   "date": "2026-12-20",
   "notes": [
+    "Ask the tutor: every class has a tutor that answers questions from your modules, works without internet, says which module the answer came from, and gives a quick question to check yourself. What you type stays on your phone.",
+    "Classes: a new card shows how your work is going: how much is turned in, on time, late, overdue and due this week, and what is due next, with All my work below it.",
+    "Class cards: larger, smoother 3D objects. Title cards: new drawn emblems.",
+    "Learner Home: announcements now come right after your profile card.",
+    "Classes and Examinations: each class card shows a small 3D object for its subject, and a tapped card grows into its class.",
+    "Every tab but Home starts with the same title card. Work cards show what kind of work it is (WW, PT, QA, EX) in a tile, in place of the coloured stripe down the left.",
+    "Class schedule: your next class with how long until it starts, the week at a glance, and your attendance: your rate, present, late, excused and absent, each subject, and the latest records.",
+    "All portals: language, text size, messages and sign out are now behind one settings button in the header. The bottom bar keeps its width when it gets smaller, so tab names no longer overlap.",
     "Learner Home: your profile card is always first. Try this next is now a short summary there, with a count for each class; tap a class to see its suggestions, which are now on each class's own page.",
     "Class leaderboard: the podium rises in 3D, the champion gets a crown and confetti. Tap the podium to play it again.",
     "E-portfolio: your outputs are shown by subject as cards on a turning 3D ring, each with how much work is handed in and your average. Swipe through them, press Play to show them one by one, and tap a card to open that subject's outputs.",
@@ -13,6 +21,14 @@
     "Examinations: Submit is now held down until the bar fills, so an exam cannot be sent by an accidental tap."
   ],
   "notes_fil": [
+    "Magtanong sa tutor: may tutor ang bawat klase na sumasagot mula sa iyong mga module, gumagana kahit walang internet, sinasabi kung saang module galing ang sagot, at may maikling tanong para masubok ka. Ang isinusulat mo ay nananatili sa iyong telepono.",
+    "Mga Klase: may bagong card na nagpapakita kung kumusta ang iyong mga gawain: ilan ang naipasa, nasa oras, huli, lampas na at takda ngayong linggo, at ang susunod na takda, kasama ang Lahat ng gawain sa ibaba nito.",
+    "Mga class card: mas malaki at mas makinis na 3D. Mga title card: bagong iginuhit na sagisag.",
+    "Home ng mag-aaral: ang mga anunsyo ay kasunod na ng iyong profile card.",
+    "Mga Klase at Pagsusulit: may maliit na 3D na bagay ang bawat class card para sa asignatura nito, at lumalaki ang pinindot na card papunta sa klase.",
+    "Pare-pareho na ang title card sa itaas ng bawat tab maliban sa Home. Nakasulat na sa isang tile kung anong uri ng gawain (WW, PT, QA, EX), kapalit ng may kulay na guhit sa kaliwa.",
+    "Iskedyul ng klase: ang susunod mong klase at kung gaano katagal pa bago magsimula, ang buong linggo, at ang iyong attendance: porsiyento, pumasok, nahuli, excused at liban, bawat asignatura, at ang pinakabagong tala.",
+    "Lahat ng portal: ang wika, laki ng teksto, mga mensahe at pag-sign out ay nasa iisang settings button na sa header. Hindi na lumiliit ang lapad ng bar sa ibaba, kaya hindi na nagpapatong ang mga pangalan ng tab.",
     "Home ng mag-aaral: laging nauuna ang iyong profile card. Maikling buod na lang doon ang Subukan ito, may bilang para sa bawat klase; pindutin ang klase para makita ang mga mungkahi, na nasa sariling pahina na ng bawat klase.",
     "Leaderboard ng klase: umaangat sa 3D ang podium, may korona at confetti ang kampeon. Pindutin ang podium para i-play muli.",
     "E-portfolio: ipinapakita ang iyong mga output ayon sa asignatura bilang mga card sa umiikot na 3D na bilog, bawat isa may bilang ng naipasang gawain at karaniwang marka. I-swipe ang mga ito, pindutin ang I-play para ipakita isa-isa, at pindutin ang card para buksan ang mga output ng asignaturang iyon.",
