@@ -1,8 +1,13 @@
 {
-  "version": "1.98.0",
-  "versionCode": 250,
+  "version": "1.99.0",
+  "versionCode": 253,
   "date": "2026-12-28",
   "notes": [
+    "Teachers now check a lesson or examination before they post it for the first time. They can leave out a wrong question or write a correction.",
+    "Grades now use the adjusted table of DepEd Order 015, s. 2026: an initial grade of 70 becomes 75. The descriptors are the new ones, from Advancing to Emerging.",
+    "Fixed: \"Read it to me\" in an activity no longer shows an error page.",
+    "RPL forms: a summary of the class, and a tap on a name shows everything the learner wrote. Both can be saved as PDF or Excel.",
+    "Sign-in: the version number no longer covers the school name while you type.",
     "Tutor: AI read all the tutor's answers again and corrected 22 of them.",
     "Teachers no longer have a list to finish. They can still find, fix or remove any answer in the Tutor tab.",
     "Each answer says if AI or a teacher checked it. The coordinator sees the percentage for each subject.",
@@ -120,6 +125,11 @@
     "Examinations: Submit is now held down until the bar fills, so an exam cannot be sent by an accidental tap."
   ],
   "notes_fil": [
+    "Sinusuri na ng guro ang aralin o pagsusulit bago ito i-post sa unang beses. Puwede niyang alisin ang maling tanong o magsulat ng pagwawasto.",
+    "Ginagamit na sa mga marka ang inayos na talahanayan ng DepEd Order 015, s. 2026: ang inisyal na 70 ay nagiging 75. Bago na rin ang mga descriptor, mula Advancing hanggang Emerging.",
+    "Inayos: hindi na nagkaka-error ang \"Basahin para sa akin\" sa gawain.",
+    "Mga RPL form: may buod ng klase, at kapag pinindot ang pangalan, makikita ang lahat ng isinulat ng mag-aaral. Puwedeng i-save bilang PDF o Excel.",
+    "Pag-sign in: hindi na natatakpan ng version number ang pangalan ng paaralan habang nagta-type.",
     "Tutor: Muling binasa ng AI ang lahat ng sagot ng tutor at 22 ang itinama.",
     "Wala nang listahang kailangang tapusin ang mga guro. Puwede pa rin nilang hanapin, ayusin o alisin ang alinmang sagot sa Tutor tab.",
     "Sinasabi ng bawat sagot kung AI o guro ang sumuri. Nakikita ng coordinator ang porsyento.",
