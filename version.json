@@ -1,8 +1,12 @@
 {
-  "version": "2.37.0",
-  "versionCode": 309,
+  "version": "2.39.0",
+  "versionCode": 313,
   "date": "2026-12-31",
   "notes": [
+    "The coordinator can add, change or remove the school years in the enrollment and early registration forms (Appointments). Update the school server (Code.gs) once so applicants see the new years.",
+    "Enrollment form: choose SY 2026–2027 or SY 2027–2028.",
+    "Coordinator, Appointments: open Enrollment or Early registration, then choose the school year.",
+    "Early registration for SY 2027-2028: a short form based on ALS Form 2, on the sign-in page. The coordinator sees the tally, the list and each form in Enrollment, Appointments, and can download the list. Applicants must be 18 or above. In Term 3, only those from regular SHS can enroll this year.",
     "Reviewer access now has a walk-through: six steps in the real app with made-up learners, from a lesson to checking, What to reteach, Try this next, the City Jail class and the whole program. The page starts with the main message and a comparison of two terms that the coordinator fills in. Details stay closed until tapped.",
     "A coordinator can give a reviewer (for example an EIAP judge) a safe sign-in: Office, Reviewer access. The reviewer opens a link, types a login name and a code, and sees the real totals of the school with no names. They cannot change anything, the access has a last day, and it can be turned off at any time.",
     "The Project ARISE title shows again on the sign-in page after you tap \"Not a student\", on every screen size. The boxes still fit without scrolling.",
@@ -191,6 +195,10 @@
     "Examinations: Submit is now held down until the bar fills, so an exam cannot be sent by an accidental tap."
   ],
   "notes_fil": [
+    "Puwede nang magdagdag, magpalit o mag-alis ang coordinator ng taong panuruan sa enrollment form at maagang pagpapatala (Appointment). I-update nang isang beses ang school server (Code.gs) para makita ito ng mga nag-a-apply.",
+    "Enrollment form: pumili ng SY 2026–2027 o SY 2027–2028.",
+    "Coordinator, Appointment: buksan ang Enrollment o Maagang pagpapatala, saka piliin ang taong panuruan.",
+    "Maagang pagpapatala para sa SY 2027-2028: maikling form na batay sa ALS Form 2, nasa sign-in page. Makikita ng coordinator ang bilang, listahan at bawat form sa Enrollment, Appointment, at mada-download ang listahan. Dapat 18 pataas ang mag-a-apply. Ngayong Term 3, mga galing sa regular SHS lang ang puwedeng mag-enroll ngayong taon.",
     "May paglibot na ang Access ng tagasuri: anim na hakbang sa mismong app na may gawa-gawang mag-aaral, mula aralin hanggang pagwawasto, Ano ang ituturo muli, Subukan ito, klase sa City Jail at ang buong programa. Nasa simula ng pahina ang pangunahing mensahe at ang paghahambing ng dalawang term na pinupunan ng coordinator. Nakasara ang mga detalye hanggang pindutin.",
     "Mabibigyan na ng coordinator ng ligtas na sign-in ang tagasuri (halimbawa, hurado ng EIAP): Opisina, Access ng tagasuri. Bubuksan ng tagasuri ang link, ita-type ang login name at code, at makikita ang totoong kabuuan ng paaralan na walang pangalan. Wala silang mababago, may huling araw ang access, at puwede itong isara anumang oras.",
     "Makikita na ulit ang pamagat na Project ARISE sa pahina ng sign-in pagkatapos pindutin ang hindi mag-aaral, sa lahat ng laki ng screen. Kasya pa rin ang mga kahon nang walang scroll.",
