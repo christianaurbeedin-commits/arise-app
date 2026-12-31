@@ -1,8 +1,10 @@
 {
-  "version": "2.35.1",
-  "versionCode": 307,
+  "version": "2.37.0",
+  "versionCode": 309,
   "date": "2026-12-31",
   "notes": [
+    "Reviewer access now has a walk-through: six steps in the real app with made-up learners, from a lesson to checking, What to reteach, Try this next, the City Jail class and the whole program. The page starts with the main message and a comparison of two terms that the coordinator fills in. Details stay closed until tapped.",
+    "A coordinator can give a reviewer (for example an EIAP judge) a safe sign-in: Office, Reviewer access. The reviewer opens a link, types a login name and a code, and sees the real totals of the school with no names. They cannot change anything, the access has a last day, and it can be turned off at any time.",
     "The Project ARISE title shows again on the sign-in page after you tap \"Not a student\", on every screen size. The boxes still fit without scrolling.",
     "Work past its due date that was never handed in now counts as zero, as in the DepEd class record. It does not count against work sent back, work waiting for a score, work without a due date, paper classes, or work due before the learner joined. The RLP shows the day and time each activity was submitted. Home has a search bar for the coordinator, advisers, teachers and the jail focal. The sign-in boxes fit the screen without scrolling. A school can change the words of its certificate in School look.",
     "Checked and fixed after a full review of the new parts. Another school no longer shows any name, office, region or logo of the first school. The class record leaves out work that has no scores yet, does not open for a class without learners, and tells the teacher when a missing score will lower a grade there. The initials on a certificate without a logo fit their circle.",
@@ -189,6 +191,8 @@
     "Examinations: Submit is now held down until the bar fills, so an exam cannot be sent by an accidental tap."
   ],
   "notes_fil": [
+    "May paglibot na ang Access ng tagasuri: anim na hakbang sa mismong app na may gawa-gawang mag-aaral, mula aralin hanggang pagwawasto, Ano ang ituturo muli, Subukan ito, klase sa City Jail at ang buong programa. Nasa simula ng pahina ang pangunahing mensahe at ang paghahambing ng dalawang term na pinupunan ng coordinator. Nakasara ang mga detalye hanggang pindutin.",
+    "Mabibigyan na ng coordinator ng ligtas na sign-in ang tagasuri (halimbawa, hurado ng EIAP): Opisina, Access ng tagasuri. Bubuksan ng tagasuri ang link, ita-type ang login name at code, at makikita ang totoong kabuuan ng paaralan na walang pangalan. Wala silang mababago, may huling araw ang access, at puwede itong isara anumang oras.",
     "Makikita na ulit ang pamagat na Project ARISE sa pahina ng sign-in pagkatapos pindutin ang hindi mag-aaral, sa lahat ng laki ng screen. Kasya pa rin ang mga kahon nang walang scroll.",
     "Zero na ang bilang ng gawaing lampas na sa takdang petsa at hindi naipasa, gaya ng sa class record ng DepEd. Hindi kasama ang gawaing ibinalik, naghihintay ng marka, walang takdang petsa, mga klaseng papel, at gawaing nauna sa pagsali ng mag-aaral. Nasa RLP na ang petsa at oras ng pagpasa ng bawat gawain. May search bar na sa Home ng coordinator, mga adviser, guro at jail focal. Kasya na sa screen ang mga kahon ng sign-in nang walang scroll. Mababago na ng paaralan ang mga salita ng sertipiko sa Itsura ng paaralan.",
     "Sinuri at inayos ang mga bagong bahagi. Wala nang makikitang pangalan, opisina, rehiyon o logo ng unang paaralan sa ibang paaralan. Hindi na isinasama sa class record ang gawaing wala pang marka, hindi ito gagawin para sa klaseng walang mag-aaral, at sinasabihan ang guro kapag may kulang na markang magpapababa ng grado roon. Kasya na sa bilog ang initials ng sertipikong walang logo.",
