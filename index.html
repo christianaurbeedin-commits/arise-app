@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#1a0e02">
 <meta property="og:title" content="Project ARISE"><meta property="og:description" content="Download the app of the ALS senior high school program of Manuel Luis Quezon Senior High School."><meta property="og:image" content="icon.png">
 <link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver"in window)document.documentElement.classList.add("cine")</script>
 <style>
 :root{--g1:#1a0e02;--g2:#6b3d06;--g3:#8a5005;--gold:#ffc600;--gold2:#ffe065;--ink:#2a1a08;--mut:#665138;--paper:#fdf8ee}
 *{box-sizing:border-box;margin:0}
@@ -29,8 +30,8 @@ a{color:inherit}
 .office b{display:block;font-size:clamp(17px,4.6vw,20px);font-weight:900;letter-spacing:-.01em;line-height:1.35}
 .office i{display:block;width:190px;height:2px;margin:10px auto 0;background:linear-gradient(to right,transparent,var(--gold2),transparent)}
 .main{display:grid;gap:26px;padding:22px 0 84px;text-align:center}
-.pro{position:relative;z-index:1;font-size:25px;font-weight:300;letter-spacing:-.01em}
-h1 img{width:min(460px,100%);margin:-46px auto -22px}
+.pro{position:relative;z-index:1;width:min(460px,100%);margin:0 auto;text-align:center;font-size:28px;line-height:1;font-weight:300;letter-spacing:-.01em;text-shadow:0 2px 12px rgba(40,20,0,.75)}
+h1{width:min(460px,100%);margin:0 auto}h1 img{width:100%;margin:-27.5% 0 -5%}
 .sub{margin-top:12px;font-size:17px;font-weight:700}
 .about{margin:8px auto 0;max-width:46ch;color:rgba(255,255,255,.9)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:10px 28px;border-radius:18px;font-size:17px;font-weight:900;text-decoration:none;transition:transform .15s,box-shadow .15s}
@@ -75,16 +76,63 @@ footer{background:var(--g1);color:#fff;text-align:center;padding:34px 0 calc(34p
 footer p{color:rgba(255,255,255,.86);font-size:14.5px}
 @media(min-width:860px){
  .main{grid-template-columns:1.15fr .85fr;align-items:center;text-align:left;gap:40px;padding:26px 0 96px}
- .pro{width:min(460px,100%);margin-left:-8px;text-align:center;font-size:28px}h1 img{margin:-82px 0 -22px -8px}.about{margin-left:0}.acts{flex-direction:row;max-width:none;margin-left:0}
+ .pro,h1{margin-left:-8px}.about{margin-left:0}.acts{flex-direction:row;max-width:none;margin-left:0}
  ol.steps{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr 1fr}
  .shots{justify-content:center;overflow:visible}.phone{width:290px}
 }
 @media(prefers-reduced-motion:no-preference){.hero .phone{animation:f 7s ease-in-out infinite}@keyframes f{50%{transform:translateY(-9px)}}}
+/* ---- the film: the sun comes up as you scroll ---- */
+.hero::after{height:150px;background:linear-gradient(to bottom,transparent,var(--g1));clip-path:none;z-index:-1}
+.dust{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.how{display:inline-block;margin-top:10px;padding:8px 0;font-weight:800;color:var(--gold2);text-underline-offset:4px}
+.show{position:relative;padding:0;background:var(--g1);color:#fff}
+.show::after,footer::before{content:"";position:absolute;left:0;right:0;height:44px;background:var(--paper)}
+.show::after{bottom:-1px;clip-path:ellipse(62% 100% at 50% 100%)}
+.stick{position:relative;overflow:hidden;padding:40px 0 70px;isolation:isolate}
+.show h2{color:#fff}.head p{font-size:14px;color:rgba(255,255,255,.82);margin-top:4px}
+.sky{position:absolute;inset:0;z-index:-1;background:linear-gradient(to bottom,#1a0e02,#3a2104 60%,#6b3d06)}
+.sun{position:absolute;left:50%;top:50%;width:150vmax;height:150vmax;margin:-75vmax;border-radius:50%;background:radial-gradient(circle,rgba(255,236,170,.95) 0,rgba(255,198,0,.62) 9%,rgba(214,130,10,.36) 22%,rgba(138,80,5,.16) 38%,transparent 56%);will-change:transform}
+.hill{position:absolute;inset:auto 0 0;height:46%;background:linear-gradient(to top,rgba(26,14,2,.96),rgba(26,14,2,.55) 55%,transparent)}
+.show .shots{margin:20px 0 0}.show figcaption{color:#fff;margin:0 0 14px}.show figcaption b{display:block;font-size:19px;font-weight:900}
+.show figcaption span{display:block;font-weight:500;font-size:15px;line-height:1.5;color:rgba(255,255,255,.9)}
+.dots{display:none}
+footer{position:relative;overflow:hidden;isolation:isolate;margin-top:40px;padding-top:70px}
+footer::before{top:-1px;clip-path:ellipse(62% 100% at 50% 0);z-index:1}
+footer .sun{z-index:-1;top:100%;opacity:.55}.end{width:min(360px,86%);margin:-20px auto 10px}
+.cine .show{height:430vh}
+.cine .stick{position:sticky;top:0;height:100vh;height:100svh;padding:0}
+.cine .head{position:relative;z-index:2;padding-top:calc(18px + env(safe-area-inset-top));text-align:center}
+.cine .show .shots{position:absolute;inset:0;margin:0;padding:0;overflow:visible;display:block;perspective:1300px}
+.cine .show figure{position:absolute;inset:92px 20px 34px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;will-change:transform,opacity}
+.cine .show figure+figure{opacity:0}
+.cine .show figcaption{margin:0;max-width:25em}.cine .show figcaption b{font-size:clamp(28px,8vw,36px);letter-spacing:-.025em;line-height:1.1;margin-bottom:6px;text-shadow:0 3px 18px rgba(26,14,2,.7)}
+.cine .show figcaption span{text-shadow:0 1px 8px rgba(26,14,2,.9)}
+.cine .show .phone{flex:none;margin:0;width:min(290px,70vw,calc((100svh - 275px)*.475));box-shadow:0 40px 80px rgba(15,7,0,.65),0 0 70px rgba(255,198,0,.16),inset 0 0 0 1px rgba(255,255,255,.18)}
+.cine .dots{position:absolute;z-index:2;display:flex;gap:8px;left:0;right:0;bottom:16px;justify-content:center}
+.dots i{width:8px;height:8px;border-radius:8px;background:rgba(255,255,255,.4);transition:width .4s,background .4s}.dots i.on{width:28px;background:var(--gold)}
+.cine .rv{opacity:0;transform:translateY(54px) scale(.97);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform 1.1s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--i,0)*110ms)}
+.cine .rv.in{opacity:1;transform:none}
+@keyframes up{from{opacity:0;transform:translateY(38px)}}
+@keyframes rise{from{opacity:0;transform:translateY(90px) scale(.86);filter:brightness(2.2)}}
+@keyframes dawn{from{transform:scale(1.22);filter:brightness(.25)}}
+.cine .hero .bg{animation:dawn 2.6s cubic-bezier(.16,1,.3,1) both}
+.cine .seals,.cine .office{animation:up 1.1s .15s cubic-bezier(.16,1,.3,1) both}
+.cine h1 img{animation:rise 1.5s .35s cubic-bezier(.16,1,.3,1) both}
+.cine .pro{animation:up 1.1s .95s cubic-bezier(.16,1,.3,1) both}
+.cine .sub{animation:up 1s 1.1s both}.cine .about{animation:up 1s 1.2s both}.cine .acts{animation:up 1s 1.3s both}.cine .ver,.cine .how{animation:up 1s 1.4s both}
+.cine .hero .phone{animation:up 1.4s .7s cubic-bezier(.16,1,.3,1) both,f 7s 2.2s ease-in-out infinite}
+@media(min-width:860px){
+ .cine .show figure{inset:60px max(40px,calc(50vw - 520px)) 30px;display:grid;grid-template-columns:1fr auto;gap:60px;justify-content:stretch}
+ .cine .show figcaption{text-align:left}.cine .show figcaption b{font-size:clamp(44px,5vw,68px);margin-bottom:14px}.cine .show figcaption span{font-size:20px;max-width:21em}
+ .cine .show .phone{width:min(330px,calc((100svh - 130px)*.462))}.cine .head{text-align:left}
+}
+@media print{.cine .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <header class="hero">
   <img class="bg" src="img/bg.webp" alt="">
+  <canvas class="dust" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="top"><button class="lang" id="lang" type="button" lang="fil">Filipino</button></div>
     <div class="seals"><img src="img/sdo.webp" alt="Schools Division Office, Manila"><img src="img/mlqshs.webp" alt="Manuel Luis Quezon Senior High School"></div>
@@ -100,12 +148,27 @@ footer p{color:rgba(255,255,255,.86);font-size:14.5px}
           <a class="btn glass" href="https://project-arise-224ec.web.app"><span data-t="web">Open the web app</span></a>
         </div>
         <p class="ver" id="ver"></p>
+        <a class="how" href="#install" data-t="ih2">See how to install it</a>
         <p class="wait" id="wait" hidden data-t="wait">The Android app is not uploaded yet. Use the web app for now.</p>
       </div>
       <div class="phone"><img src="img/login.webp" width="560" height="1212" alt="The ARISE sign-in page"></div>
     </div>
   </div>
 </header>
+
+<section class="show" id="inside" aria-labelledby="ph">
+  <div class="stick">
+    <div class="sky" aria-hidden="true"><i class="sun"></i><i class="hill"></i></div>
+    <div class="wrap head"><h2 id="ph" data-t="ph">Inside the app</h2><p data-t="pl">The names and records in these pictures are samples.</p></div>
+    <div class="shots" tabindex="0" role="group" aria-label="Pictures of the app">
+      <figure><figcaption><b data-t="c1">What is due</b><span data-t="d1">See today’s work, due dates and feedback from your teacher.</span></figcaption><div class="phone"><img src="img/home.webp" width="560" height="1212" alt="The home page of a learner, with the work that is due"></div></figure>
+      <figure><figcaption><b data-t="c2">My classes</b><span data-t="d2">Open each subject for its lessons, activities and grades.</span></figcaption><div class="phone"><img src="img/classes.webp" width="560" height="1212" alt="The classes of a learner"></div></figure>
+      <figure><figcaption><b data-t="c3">e-Portfolio</b><span data-t="d3">Your finished work and official forms, ready as one PDF.</span></figcaption><div class="phone"><img src="img/portfolio.webp" width="560" height="1212" alt="The e-Portfolio of a learner"></div></figure>
+      <figure><figcaption><b data-t="c4">Learner progress</b><span data-t="d4">Teachers see who is moving ahead and who needs help.</span></figcaption><div class="phone"><img src="img/progress.webp" width="560" height="1212" alt="The progress records a teacher sees"></div></figure>
+      </div>
+    <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
 
 <main class="wrap">
   <section id="install">
@@ -135,16 +198,6 @@ footer p{color:rgba(255,255,255,.86);font-size:14.5px}
     <ul id="notes"></ul>
   </section>
 
-  <section>
-    <h2 data-t="ph">Inside the app</h2>
-    <p class="lead sm" data-t="pl">The names and records in these pictures are samples.</p>
-    <div class="shots" tabindex="0" role="group" aria-label="Pictures of the app">
-      <figure><div class="phone"><img loading="lazy" src="img/home.webp" width="560" height="1212" alt="The home page of a learner, with the work that is due"></div><figcaption data-t="c1">What is due</figcaption></figure>
-      <figure><div class="phone"><img loading="lazy" src="img/classes.webp" width="560" height="1212" alt="The classes of a learner"></div><figcaption data-t="c2">My classes</figcaption></figure>
-      <figure><div class="phone"><img loading="lazy" src="img/portfolio.webp" width="560" height="1212" alt="The e-Portfolio of a learner"></div><figcaption data-t="c3">e-Portfolio</figcaption></figure>
-      <figure><div class="phone"><img loading="lazy" src="img/progress.webp" width="560" height="1212" alt="The progress records a teacher sees"></div><figcaption data-t="c4">Learner progress</figcaption></figure>
-    </div>
-  </section>
 
   <section style="padding-top:8px">
     <div class="two">
@@ -154,7 +207,8 @@ footer p{color:rgba(255,255,255,.86);font-size:14.5px}
   </section>
 </main>
 
-<footer><div class="wrap">
+<footer><i class="sun" aria-hidden="true"></i><div class="wrap">
+  <img class="end" loading="lazy" src="img/title.webp" width="900" height="639" alt="">
   <p><b>Alternative Learning System · Senior High School</b></p>
   <p>Manuel Luis Quezon Senior High School</p>
 </div></footer>
@@ -169,13 +223,13 @@ var qrcode=(function(){var P=function(x,w){var g=236,l=17,n=x,s=O[w],t=null,r=0,
    and the version and notes come from version.json beside this page. */
 const FIL = {about:"Ang app na ginagamit ng aming mga mag-aaral at guro sa ALS senior high school: mga aralin, gawain, marka, iskedyul at e-Portfolio sa iisang lugar.",
 get:"I-download para sa Android",web:"Buksan ang web app",wait:"Hindi pa naka-upload ang Android app. Gamitin muna ang web app.",
-ih:"Paano ito i-install",il:"Gumagana ito sa mga teleponong may Android 7 o mas bago.",
+ih2:"Tingnan kung paano i-install",ih:"Paano ito i-install",il:"Gumagana ito sa mga teleponong may Android 7 o mas bago.",
 s1:"I-download ang file",s1p:"Pindutin ang I-download para sa Android sa itaas. Kung magtanong ang Chrome, piliin ang Download anyway.",
 s2:"Buksan ang ProjectARISE.apk",s2p:"Hanapin ito sa notifications o sa Downloads folder.",
 s3:"Payagan ang pag-install",s3p:"Isang beses magtatanong ang Android kung puwedeng mag-install ang app na ito. Payagan, bumalik, at pindutin ang Install.",
 s4:"Mag-sign in",s4p:"Gamitin ang iyong 12-digit na LRN at password sa ARISE. Kung guro o kawani, pindutin muna ang Not a student? Kailangan ng signal sa unang pagkakataon.",
 up:"Mag-a-update? I-install ang bagong file sa ibabaw ng lumang app. Huwag muna itong i-uninstall para hindi mawala ang mga gawaing hindi pa naipapadala.",
-qh:"I-scan para buksan",ql:"Itapat ang camera ng ibang telepono sa code, saka pindutin ang link.",q1:"Web app",q1p:"Para sa iPhone at computer",q2:"Android app",q2p:"Binubuksan ang download sa GitHub",nh:"Ano ang bago",ph:"Sa loob ng app",pl:"Halimbawa lamang ang mga pangalan at tala sa mga larawang ito.",
+qh:"I-scan para buksan",ql:"Itapat ang camera ng ibang telepono sa code, saka pindutin ang link.",q1:"Web app",q1p:"Para sa iPhone at computer",q2:"Android app",q2p:"Binubuksan ang download sa GitHub",nh:"Ano ang bago",d1:"Makikita ang mga gawain, petsa ng pasahan at feedback ng guro.",d2:"Buksan ang bawat asignatura para sa mga aralin, gawain at marka.",d3:"Mga natapos na gawain at opisyal na form, handa sa iisang PDF.",d4:"Makikita ng guro kung sino ang umuusad at sino ang nangangailangan ng tulong.",ph:"Sa loob ng app",pl:"Halimbawa lamang ang mga pangalan at tala sa mga larawang ito.",
 c1:"Mga dapat ipasa",c2:"Mga klase ko",c3:"e-Portfolio",c4:"Pag-unlad ng mag-aaral",
 k1:"Naka-iPhone o computer?",k1p:"Buksan na lang ang web app. Iisa ang account at mga tala. Kailangan ng iPhone ang iOS 16.4 o mas bago.",
 k2:"Ang iyong privacy",k2p:"Mga mag-aaral at kawani na may account lamang ang makakabukas ng mga tala. Mababasa ang privacy notice sa loob ng app."};
@@ -211,6 +265,36 @@ if (user) fetch("https://api.github.com/repos/" + user + "/" + repo + "/releases
   if (file) { $("#get").href = file.browser_download_url; size = (file.size / 1048576).toFixed(1) + " MB"; apkCode(); draw(); }
   else if (r.ok || r.status === 404) { $("#wait").hidden = false; $("#get").hidden = true; $("#get").style.display = "none"; }
 }).catch(() => {});
+/* The film. Nothing takes over the scroll: the page only answers to it, a little late, so it glides. */
+if (document.documentElement.classList.contains("cine")) {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), {rootMargin:"0px 0px -9% 0px"});
+  document.querySelectorAll("main h2,main .lead,ol.steps li,.note,main .card,.new").forEach(n => { if (n.closest(".new") && !n.matches(".new")) return; n.classList.add("rv"); n.style.setProperty("--i", n.matches("li,.card") ? [...n.parentNode.children].indexOf(n) % 4 : 0); io.observe(n); });
+  const show = $(".show"), figs = [...show.querySelectorAll("figure")], dots = [...show.querySelectorAll(".dots i")], sun = show.querySelector(".sun"), foot = $("footer"), fsun = foot.querySelector(".sun"), end = $(".end");
+  const hero = $(".hero"), bg = hero.querySelector(".bg"), logo = [$(".pro"), $("h1")], tel = hero.querySelector(".phone"), cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), ease = x => x * x * (3 - 2 * x);
+  let y = scrollY, H, top0, len, hh, ft, tick = 0, wide;
+  const size = () => { H = innerHeight; wide = innerWidth >= 860; top0 = show.offsetTop; len = show.offsetHeight - H; hh = hero.offsetHeight; ft = foot.offsetTop; go(); };
+  const paint = () => {
+    const h = cl(y / hh);
+    if (h < 1) { bg.style.translate = "0 " + h * 22 + "%"; bg.style.scale = 1 + h * .16; logo.forEach(n => n.style.translate = "0 " + h * (wide ? 130 : 60) + "px"); if (wide) tel.style.translate = "0 " + h * -70 + "px"; }
+    const p = cl((y - top0) / len), x = p * (figs.length - .5), k = Math.floor(x), at = Math.min(figs.length - 1, k + ease(cl((x - k - .5) / .5)));
+    if (y > top0 - H && y < top0 + len + H) {
+      sun.style.transform = "translateY(" + (46 - p * 46) + "vh) scale(" + (wide ? .7 + p * .3 : .8 + p * .55) + ")";
+      figs.forEach((f, i) => { const d = i - at, a = Math.abs(d); f.style.opacity = cl(1 - a * 1.9); f.style.visibility = a > .6 ? "hidden" : "visible";
+        f.firstChild.style.transform = "translateY(" + d * 90 + "px)"; f.lastChild.style.transform = "translate3d(" + d * (wide ? 60 : 40) + "px," + d * 130 + "px," + a * -420 + "px) rotateY(" + (d * -48 + (wide ? -9 : 0)) + "deg) rotateX(" + d * 12 + "deg)"; });
+      dots.forEach((n, i) => n.classList.toggle("on", i === Math.round(at)));
+    }
+    const e = cl((y + H - ft) / Math.min(H, foot.offsetHeight)); fsun.style.transform = "translateY(" + (40 - e * 55) + "vh) scale(.6)"; end.style.transform = "translateY(" + (1 - e) * 90 + "px)"; end.style.opacity = cl(e * 1.6);
+  };
+  const loop = () => { const d = scrollY - y; y = Math.abs(d) < .4 ? scrollY : y + d * .16; paint(); tick = y === scrollY ? 0 : requestAnimationFrame(loop); };
+  const go = () => { if (!tick) tick = requestAnimationFrame(loop); };
+  addEventListener("scroll", go, {passive:true}); addEventListener("resize", size); addEventListener("load", size); new ResizeObserver(size).observe(document.body); size();
+  /* gold dust in the light of the first screen; it rests when the screen is out of view */
+  const c = $(".dust"), g = c.getContext("2d"); let W, D, on = 0, P = [];
+  const fit = () => { W = c.width = c.offsetWidth; D = c.height = c.offsetHeight; P = Array.from({length: W < 700 ? 26 : 54}, () => [Math.random() * W, Math.random() * D, .6 + Math.random() * 1.7, .1 + Math.random() * .3, Math.random() * 6]); };
+  const fly = t => { if (!on) return; g.clearRect(0, 0, W, D); P.forEach(q => { q[1] -= q[3]; if (q[1] < -4) q[1] = D; g.globalAlpha = .2 + .45 * Math.abs(Math.sin(t / 1900 + q[4])); g.fillStyle = "#ffe08a"; g.beginPath(); g.arc(q[0] + Math.sin(t / 2600 + q[4]) * 14, q[1], q[2], 0, 7); g.fill(); }); requestAnimationFrame(fly); };
+  fit(); addEventListener("resize", () => { if (c.offsetWidth !== W) fit(); });
+  new IntersectionObserver(e => { const v = e[0].isIntersecting; if (v && !on) { on = 1; requestAnimationFrame(fly); } else if (!v) on = 0; }).observe(c);
+}
 </script>
 </body>
 </html>
